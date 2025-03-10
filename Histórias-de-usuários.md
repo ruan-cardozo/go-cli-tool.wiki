@@ -1,12 +1,15 @@
 # Histórias de usuários - Geral
-Eu como desenvolvedor quero uma ferramenta CLI (Command Line Interface) para auxiliar na análise estática dos códigos desenvolvidos nos projetos de software.
+* Como desenvolvedor, quero uma ferramenta CLI para realizar análise estática do código, para identificar padrões, métricas e possíveis melhorias no código do meu projeto.
 
 # Histórias de usuários - Sprint 1
-Eu como desenvolvedor quando estou desenvolvendo softwares, quero uma funcionalidade para auxiliar na contagem de linhas do código.
-Eu como desenvolvedor
-Eu como desenvolvedor
-Eu como desenvolvedor
-Eu como desenvolvedor
-Eu como desenvolvedor
+* Como desenvolvedor, quero uma funcionalidade de contagem de linhas de código, para avaliar o tamanho do meu código e facilitar a análise de complexidade.
+* Como desenvolvedor, quero uma funcionalidade de contagem de funções e classes, para entender melhor a estrutura e modularidade do código.
+* Como desenvolvedor, quero uma funcionalidade de contagem de linhas de comentários, para verificar a documentação e clareza do código.
+
+# Histórias de usuários - Sprint 2
+
+# Histórias de usuários - Sprint 3
+
+
 
 
